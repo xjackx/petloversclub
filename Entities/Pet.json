@@ -1,0 +1,79 @@
+{
+  "name": "Pet",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Pet's name"
+    },
+    "species": {
+      "type": "string",
+      "enum": [
+        "dog",
+        "cat",
+        "bird",
+        "rabbit",
+        "hamster",
+        "fish",
+        "reptile",
+        "other"
+      ],
+      "description": "Type of pet"
+    },
+    "breed": {
+      "type": "string",
+      "description": "Pet's breed"
+    },
+    "age": {
+      "type": "number",
+      "description": "Pet's age in years"
+    },
+    "gender": {
+      "type": "string",
+      "enum": [
+        "male",
+        "female",
+        "unknown"
+      ]
+    },
+    "color": {
+      "type": "string",
+      "description": "Pet's color/markings"
+    },
+    "photo_url": {
+      "type": "string",
+      "description": "Photo of the pet"
+    },
+    "description": {
+      "type": "string",
+      "description": "Additional details about the pet"
+    },
+    "owner_name": {
+      "type": "string"
+    },
+    "owner_email": {
+      "type": "string"
+    },
+    "owner_phone": {
+      "type": "string"
+    },
+    "owner_address": {
+      "type": "string"
+    },
+    "is_neutered": {
+      "type": "boolean"
+    },
+    "is_vaccinated": {
+      "type": "boolean"
+    },
+    "is_microchipped": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "name",
+    "species",
+    "owner_name",
+    "owner_email"
+  ]
+}

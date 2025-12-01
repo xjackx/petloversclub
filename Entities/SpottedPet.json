@@ -1,0 +1,67 @@
+{
+  "name": "SpottedPet",
+  "type": "object",
+  "properties": {
+    "species": {
+      "type": "string",
+      "enum": [
+        "dog",
+        "cat",
+        "bird",
+        "rabbit",
+        "hamster",
+        "other"
+      ]
+    },
+    "description": {
+      "type": "string"
+    },
+    "color": {
+      "type": "string"
+    },
+    "photo_url": {
+      "type": "string"
+    },
+    "spotted_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "spotted_time": {
+      "type": "string"
+    },
+    "location": {
+      "type": "string"
+    },
+    "location_lat": {
+      "type": "number"
+    },
+    "location_lng": {
+      "type": "number"
+    },
+    "spotter_name": {
+      "type": "string"
+    },
+    "spotter_email": {
+      "type": "string"
+    },
+    "spotter_phone": {
+      "type": "string"
+    },
+    "additional_notes": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "resolved"
+      ],
+      "default": "active"
+    }
+  },
+  "required": [
+    "species",
+    "location",
+    "spotted_date"
+  ]
+}
